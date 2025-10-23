@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+#pai{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+#container{
+    width: 300px;
+    height: 400px;
+    border: solid 2px black;
+    background-image: url(https://sitecontent.kumon.com.br/site/general/638814864529335322_cultura-japonesa.jpg?width=100);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+
+    /* trancisão suave */
+    transition: all 4s ease-in-out;
+    display: flex;
+    justify-content: center;
+    
+    align-items: center;
+
+}
+#container:hover{
+    border-radius: 20px;
+    background-image: url(https://i0.wp.com/60mais.com.br/wp-content/uploads/2022/10/Screen-Shot-2022-10-19-at-10.55.31.png?fit=660%2C438&ssl=1);
+    background-size: 100% 100%;
+
+    /* animações de transformação */
+
+    transform: scale(1.1);
+
+    transform: rotateY(360deg);
+
+    
+}
+#roma{
+    
+    width: 300px;
+    height: 400px;
+    border: solid 2px black;
+    background-image: url(https://cdn.americachip.com/wp-content/uploads/2022/09/Coliseu-em-Roma.png?strip=all&lossy=1&quality=92&webp=92&resize=1020%2C680&ssl=1);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+
+    /* trancisão suave */
+    transition: all 4s ease-in-out;
+}
+#roma:hover{
+    border-radius: 20px;
+    background-image: url(https://italianismo.com.br/wp-content/uploads/2024/09/viver-em-roma.jpg);
+    background-size: 100% 100%;
+
+    /* animações de transformação */
+
+    transform: scale(1.1);
+
+    transform: rotateY(360deg);
+
+    
+}
+#brasil{
+    
+    width: 300px;
+    height: 400px;
+    border: solid 2px black;
+    background-image: url(https://humanidades.com/wp-content/uploads/2017/04/brasil-1-e1566159463813-800x400.jpg);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+
+    /* trancisão suave */
+    transition: all 4s ease-in-out;
+}
+#brasil:hover{
+    border-radius: 20px;
+    background-image: url(https://www.melhoresdestinos.com.br/wp-content/uploads/2019/11/lencois-maranhenses-capa.jpg);
+    background-size: 100% 100%;
+
+    /* animações de transformação */
+
+    transform: scale(1.1);
+
+    transform: rotateY(360deg);
+
+    
+}
+
+#grecia{
+    
+    width: 300px;
+    height: 400px;
+    border: solid 2px black;
+    background-image: url(https://images.squarespace-cdn.com/content/v1/55b7e44de4b0af4724ac5dd6/1648050127805-AR2YZP95C9IV0UC7MHK8/grecia-onde-ficar.jpg?format=2500w);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+
+    /* trancisão suave */
+    transition: all 4s ease-in-out;
+}
+#grecia:hover{
+    border-radius: 20px;
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Parthenon_from_west.jpg/330px-Parthenon_from_west.jpg);
+    background-size: 100% 100%;
+
+    /* animações de transformação */
+
+    transform: scale(1.1);
+
+    transform: rotateY(360deg);
+
+    
+}
+
+#finlandia{
+    
+    width: 300px;
+    height: 400px;
+    border: solid 2px black;
+    background-image: url(https://jornalsemanario.com.br/wp-content/uploads/2023/02/Finlandia-768x506.jpg);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+
+    /* trancisão suave */
+    transition: all 4s ease-in-out;
+}
+#finlandia:hover{
+    border-radius: 20px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT17W945VJJYf3s9G4c2SiuzUFFMuvDMf6eFA&s);
+    background-size: 100% 100%;
+
+    /* animações de transformação */
+
+    transform: scale(1.1);
+
+    transform: rotateY(360deg);
+
+    
+}
